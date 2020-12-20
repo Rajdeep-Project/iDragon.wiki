@@ -1,0 +1,2 @@
+# Welcome to the iDragon wiki!
+The <strong>iDragonJS</strong> is a free <strong><em>Open Source</em></strong> <em>Web Game</em> purely written in <strong>HTML&copy;</strong>, <strong>CSS&copy;</strong> and <strong>JavaScript&copy;</strong> .This Project was started at 14th December, 2020 and completed on 20th December, 2020 .It is managed by <strong>[Rajdeep-Project Team](https://www.github.com/Rajdeep-Project)</strong> and <strong>[RMBuild Dev Team](http://www.rmbuild.cf)</strong> .
